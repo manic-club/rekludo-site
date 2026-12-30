@@ -98,6 +98,7 @@ h2 { font-size: clamp(48px, 6vw, 80px); line-height: .95; margin: 12px 0 48px; }
 .cta h2 { font-size: clamp(60px, 9vw, 128px); line-height: .9; margin: 0; }
 .cta p { margin: 24px auto 36px; font-size: 18px; line-height: 1.5; color: var(--soft); max-width: 480px; }
 .cta .cap { margin-top: 20px; }
+.cta .fine { margin: 12px auto 0; font-size: 15px; color: var(--muted); }
 
 /* footer */
 .foot { border-top: 1px solid var(--line); }
@@ -144,7 +145,11 @@ h2 { font-size: clamp(48px, 6vw, 80px); line-height: .95; margin: 12px 0 48px; }
 .why-copy strong { color: var(--ink); }
 .fact { margin: 0; display: flex; align-items: center; gap: 36px; background: var(--card); border-radius: 20px; padding: 32px 36px; }
 .fact-tiles { display: flex; gap: 8px; flex: none; }
-.fact-tiles .t { width: 64px; height: 92px; font-size: 66px; border-radius: 9px; }
+.fact-tiles .t { width: 48px; height: 68px; font-size: 50px; }
+.fact-rows { display: grid; gap: 12px; flex: none; }
+.fact-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.fact-row .t { background: var(--ink); color: var(--board); }
+.fact-row.jar .t { background: var(--signal); }
 .fact figcaption { font-size: 19px; line-height: 1.5; color: var(--soft); max-width: 640px; }
 .fact figcaption .cap { display: block; margin-bottom: 8px; color: var(--signal); }
 @media (max-width: 820px) {
@@ -153,7 +158,10 @@ h2 { font-size: clamp(48px, 6vw, 80px); line-height: .95; margin: 12px 0 48px; }
   .formula { grid-template-columns: 1fr; gap: 6px; justify-items: stretch; }
   .fo { transform: rotate(90deg); justify-self: center; }
   .fact { flex-direction: column; align-items: flex-start; gap: 22px; padding: 26px; }
-  .fact-tiles .t { width: 54px; height: 78px; font-size: 56px; }
+  .fact-rows { width: 100%; }
+  .fact-row { gap: 12px; }
+  .fact-tiles { gap: 6px; }
+  .fact-tiles .t { width: 40px; height: 58px; font-size: 42px; }
 }
 
 /* rolling letters on load: hidden until the script starts (a timed fallback shows the text if it never does) */

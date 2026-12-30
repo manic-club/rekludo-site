@@ -26,6 +26,4 @@ When GitHub has checked the DNS, tick "Enforce HTTPS" in the repo's Pages settin
 ## Launch-day swaps
 - Replace both **Coming soon** buttons (hero and closing call) with the App Store badge linking to `https://apps.apple.com/app/id6835205482`.
 - Uncomment the **Smart App Banner** meta tag in `index.html` (`app-id=6835205482`).
-- Replace the screenshots in `img/` if the game's look has changed.
-- Put the AdMob `app-ads.txt` line in a file called `app-ads.txt` at the root (or on manic.club, whichever domain the App Store listing's marketing URL uses).
 - Privacy and Support live on manic.club: `https://manic.club/privacy/rekludo/` and `https://manic.club/support/`.
